@@ -2,7 +2,9 @@
 
 本结构用于内置图像工具，不是 API 参数格式。默认新制作任务为七张图库＋六组 A+ 双端，共十九张；生成前统一商品锁定信息和一份共享视觉规范，分别写每张的内容与构图，不分成两套独立风格。只填对当前图片有意义的字段，不复制未知事实。明确单套、单张或局部修订时只写指定图片，额外列出编辑范围及必须保留的部分。先按 SKILL.md 的品类建议选择方向；用具体的材质、用光、配色和构图描述品质感。
 
-A+ 任务先按 [双端内容规划](aplus-images.md) 明确组号及购买问题；双端任务每组分别写 desktop 1464×600、mobile 600×450 提示词，移动版写清重新排版方案，不沿用图库画幅。指定单端修订只写该端提示词，另一端沿用原版并记录版本。A+ 图内标题与必要解释按其专门流程处理，主图零文字与图库副图短标题规则不套到 A+。
+A+ 任务先按 [双端内容规划](aplus-images.md) 明确组号及购买问题；双端任务每组分别写 desktop 1464×600、mobile 600×450 提示词，移动版写清重新排版方案，不沿用图库画幅。指定单端修订只写该端提示词，另一端沿用原版并记录版本。主图保持零叠加文字；副图与 A+ 根据购买问题安排必要标题、解释与标注，不统一限制短标题。
+
+先按 [卖点规划与画面表达](selling-point-planning.md) 建立覆盖表，再填写下列字段。不能只把“高转化”“简约”“高级”写进提示词：写清本图要传达的价值、看得见的依据，以及该价值在手机画面中的位置与层级。
 
 A+ 的 `Art direction / Lighting / Color palette / Typography / Materials` 必须沿用同 SKU 七图已确认的共享视觉规范，写明参考的七图版本和图片用途。使用已有七图作为风格参考时明确“继承光色、材质、字体和视觉气质，重新设计本组画面，不复制已发布成图”。没有查看旧七图时，不写“已匹配原七图”的结论。
 
@@ -18,6 +20,9 @@ Reference images: [each supplied image and its role, if available]
 Actual tool reference inputs: [actual SKU photo identifiers supplied through the current tool's supported reference mechanism; edit target when editing; label style/composition references separately]
 Shared visual style: [same-SKU gallery version and shared style record; or clearly marked provisional direction]
 Primary request: [the clear purchasing question this image answers]
+Buyer value and limits: [specific source-backed benefit or selection information, including material usage/fit limitations; MAIN identifies the actual sold product without added copy]
+Visible evidence: [actual structure, detail, action, measurement or supported data that makes this point understandable; locate it in the composition]
+Information hierarchy: [main product/proof, exact headline, necessary explanation and detail labels; remove repetition, not essential facts; MAIN has no overlays]
 Art direction: [category-appropriate visual character; intended audience/positioning if known]
 Scene/backdrop: [pure white for MAIN; appropriate setting for secondary]
 Composition/framing: [immediately recognizable focal point; complete product or a justified detail view]
@@ -84,7 +89,7 @@ Text (verbatim): No added text.
 ## 常见错误
 
 - 七宫格代替七张文件：分别生成和保存。
-- 每张都贴卖点与尺寸：主图无叠加文案，双单位集中在尺寸图。
+- 主图叠加卖点或所有副图重复同样内容：主图保持无叠加文案；副图按不同购买问题分工，必要标题、解释和特写不能因追求少字而省略，双单位尺寸集中在尺寸图。
 - 用 `4K` 或 300 DPI 代替验收：读取真实宽高像素。
 - 缺照片就擅自画通用款：默认实物还原，先推进有依据的部分或规划并说明缺项；只有用户明确要求或接受概念探索时才生成概念图。
 - 把装饰花、鞋、首饰或收纳袋暗示为附送：通过构图、实际包含物说明及必要短注释消除误解。
