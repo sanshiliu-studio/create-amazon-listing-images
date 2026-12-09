@@ -15,6 +15,7 @@ Human scene: [gallery 03/07 by default: distinct setting, verified product use a
 Product truth: [same-SKU fact-record path; confirmed color, silhouette, material, structure, dimensions, sold quantity and included accessories]
 Claims and evidence: [only verified functions/benefits and their specific sources; unknown or unsupported items to omit]
 Reference images: [each supplied image and its role, if available]
+Actual tool reference inputs: [actual SKU photo identifiers supplied through the current tool's supported reference mechanism; edit target when editing; label style/composition references separately]
 Shared visual style: [same-SKU gallery version and shared style record; or clearly marked provisional direction]
 Primary request: [the clear purchasing question this image answers]
 Art direction: [category-appropriate visual character; intended audience/positioning if known]
@@ -85,7 +86,7 @@ Text (verbatim): No added text.
 - 七宫格代替七张文件：分别生成和保存。
 - 每张都贴卖点与尺寸：主图无叠加文案，双单位集中在尺寸图。
 - 用 `4K` 或 300 DPI 代替验收：读取真实宽高像素。
-- 没照片就完全不启动：可先生成明确标记的概念图，并索要核实所需资料。
+- 缺照片就擅自画通用款：默认实物还原，先推进有依据的部分或规划并说明缺项；只有用户明确要求或接受概念探索时才生成概念图。
 - 把装饰花、鞋、首饰或收纳袋暗示为附送：通过构图、实际包含物说明及必要短注释消除误解。
 - 只写 premium/luxury，或一律米色、黑金、低饱和：按品类落实光线、材质和构图，保留商品本色。
 - 图很精致却看不清商品或用途：完成手机缩略图、放大细节和购买判断三项视觉验收。

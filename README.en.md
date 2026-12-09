@@ -71,6 +71,10 @@ Install it with the name create-amazon-listing-images.
 
 Invoke it in a subsequent turn. If it does not appear, reopen Codex. You can also download the repository and attach its `SKILL.md` to a conversation. See the [official skill installation guidance](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use).
 
+For project discovery, expose the skill at `<project>/.agents/skills/create-amazon-listing-images/SKILL.md`. Existing `.codex/skills` installations can use a directory link to the original folder, keeping one source rather than independent copies. Add a project `AGENTS.md` instruction to read that file for product-image tasks. If discovery has not refreshed, explicitly provide the full skill path; report the path actually read at task startup. Filesystem accessibility alone does not prove the current session has refreshed its skill list.
+
+Actual-product reproduction is the default; concept exploration requires an explicit user request or acceptance. Supply actual SKU references and product invariants with every product-image call. Bind each visual review to the final file's SHA-256 and recheck it before delivery. File-validator success does not establish product fidelity, and scripts must not populate visual-review passes automatically.
+
 The file validators use Python 3.11+ and Pillow/ImageCms. Install the pinned dependency when needed:
 
 ```sh

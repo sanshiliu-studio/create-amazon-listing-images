@@ -90,6 +90,10 @@ https://github.com/sanshiliu-studio/create-amazon-listing-images
 
 安装后在新一轮对话调用；没有出现时重新打开 Codex。也可先下载仓库，在对话中附上本目录的 `SKILL.md`，要求按该技能执行。[官方技能安装说明](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use)
 
+项目级安装应使 `<项目>/.agents/skills/create-amazon-listing-images/SKILL.md` 可读取。已有旧 `.codex/skills` 安装可在新位置建立指向原目录的目录链接，保持只有 1 份规则，不复制成 2 个独立版本。若自动列表未出现，直接指定完整 `SKILL.md` 路径读取，并在项目 `AGENTS.md` 要求商品图任务先读该文件。目录可读不等于当前会话已刷新，启动时应说明实际读取路径；目录变化未显示时重新打开 Codex。
+
+默认实物还原，只有用户明确接受才制作概念图。每次含产品的图像调用实际传入本款参考与不可改动细节；逐张终检绑定最终文件 SHA-256，交付前核对仍匹配。文件检查 `passed` 不代表产品一致性通过，不能用脚本批量填写视觉核验结论。
+
 需要运行文件验收时，使用 Python 3.11+ 与 Pillow/ImageCms。本项目固定依赖版本便于复现检查：
 
 ```sh
