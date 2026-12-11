@@ -1,0 +1,41 @@
+name: Maintain changelog
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: maintain-changelog-main
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Fill missing entries
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git pull --ff-only origin main
+            python3 .github/scripts/update_changelog.py
+            if git diff --quiet HEAD -- CHANGELOG.md && git ls-files --error-unmatch CHANGELOG.md >/dev/null; then
+              exit 0
+            fi
+            git add -- CHANGELOG.md
+            git commit -m '补齐更新日志'
+            if git push origin HEAD:main; then exit 0; fi
+            git reset --soft HEAD^
+            git restore --source=HEAD --staged --worktree -- CHANGELOG.md
+          done
+          exit 1
