@@ -1,9 +1,9 @@
 ---
-name: create-amazon-listing-images
+name: sanshiliu-amazon-image-skill
 description: "Use when creating or revising Amazon US product gallery images, 亚马逊七图、主图、副图, or A+/高级A+ images and their content plans. A+ uses paired desktop/mobile image exports. Not for unrelated illustration or Amazon operations reporting."
 ---
 
-# 亚马逊美国站商品七图与 A+ 图片
+# 三十六亚马逊图片生成器
 
 制作 Amazon 美国站商品图库与 A+：新制作任务默认同时规划并交付七张商品图库图（1 张主图＋6 张副图）和六组 A+ 桌面/移动图（12 张），目标共 **19 张独立图片**，共用一份视觉规范。真实商品信息优先，每张解决一个购买问题。默认中文沟通、英文图内文案；明确限定范围的单套、单张、补图或修订任务按指定范围执行。
 

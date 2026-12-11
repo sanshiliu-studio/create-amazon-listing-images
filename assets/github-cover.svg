@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title desc">
-  <title id="title">Amazon Listing Images — 三十六</title>
+  <title id="title">三十六亚马逊图片生成器</title>
   <desc id="desc">A shared visual system for 7 gallery images, 6 desktop A+ images and 6 mobile A+ images, 19 assets in total.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1224"/><stop offset="1" stop-color="#142738"/></linearGradient>
@@ -13,8 +13,8 @@
   <g font-family="Arial, 'Microsoft YaHei', sans-serif">
     <rect x="64" y="53" width="128" height="28" rx="14" fill="#243b4a"/>
     <text x="128" y="72" text-anchor="middle" fill="#99f6e4" font-size="12" font-weight="700" letter-spacing="2">CODEX SKILL</text>
-    <text x="64" y="151" fill="#f8fafc" font-size="50" font-weight="700" letter-spacing="-1.8">Amazon Listing</text>
-    <text x="64" y="207" fill="url(#accent)" font-size="50" font-weight="700" letter-spacing="-1.8">Images</text>
+    <text x="64" y="151" fill="#f8fafc" font-size="50" font-weight="700" letter-spacing="-1.8">三十六亚马逊</text>
+    <text x="64" y="207" fill="url(#accent)" font-size="50" font-weight="700" letter-spacing="-1.8">图片生成器</text>
     <text x="67" y="252" fill="#cbd5e1" font-size="21">七图与 A+ 成套制作</text>
     <text x="67" y="285" fill="#94a3b8" font-size="15">SHARED VISUAL SYSTEM · PRODUCT FIDELITY</text>
     <path d="M67 321H497" stroke="#334155"/>

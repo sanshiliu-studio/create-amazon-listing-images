@@ -1,10 +1,10 @@
 <div align="center">
 
 <a href="https://sanshiliu.com/">
-  <img src="assets/github-cover.svg" alt="Amazon Listing Images · 七图与 A+ 成套制作 · 三十六" width="100%">
+  <img src="assets/github-cover.svg" alt="三十六亚马逊图片生成器 · 七图与 A+ 成套制作 · 三十六" width="100%">
 </a>
 
-# Amazon Listing Images
+# 三十六亚马逊图片生成器
 
 **把商品资料，变成视觉统一的亚马逊七图与 A+ 图片。**
 
@@ -90,13 +90,13 @@ A+ 默认 6 组内容：**产品定位 → 核心价值 → 材质结构 → 使
 
 ```text
 使用 $skill-installer，从以下 GitHub 仓库根目录安装技能，
-技能名称为 create-amazon-listing-images：
+技能名称为 sanshiliu-amazon-image-skill：
 https://github.com/sanshiliu-studio/create-amazon-listing-images
 ```
 
 安装后在新一轮对话调用；没有出现时重新打开 Codex。也可先下载仓库，在对话中附上本目录的 `SKILL.md`，要求按该技能执行。[官方技能安装说明](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use)
 
-项目级安装应使 `<项目>/.agents/skills/create-amazon-listing-images/SKILL.md` 可读取。已有旧 `.codex/skills` 安装可在新位置建立指向原目录的目录链接，保持只有 1 份规则，不复制成 2 个独立版本。若自动列表未出现，直接指定完整 `SKILL.md` 路径读取，并在项目 `AGENTS.md` 要求商品图任务先读该文件。目录可读不等于当前会话已刷新，启动时应说明实际读取路径；目录变化未显示时重新打开 Codex。
+项目级安装应使 `<项目>/.agents/skills/sanshiliu-amazon-image-skill/SKILL.md` 可读取。已有旧 `.codex/skills` 安装可在新位置建立指向原目录的目录链接，保持只有 1 份规则，不复制成 2 个独立版本。若自动列表未出现，直接指定完整 `SKILL.md` 路径读取，并在项目 `AGENTS.md` 要求商品图任务先读该文件。目录可读不等于当前会话已刷新，启动时应说明实际读取路径；目录变化未显示时重新打开 Codex。
 
 默认实物还原，只有用户明确接受才制作概念图。每次含产品的图像调用实际传入本款参考与不可改动细节；逐张终检绑定最终文件 SHA-256，交付前核对仍匹配。文件检查 `passed` 不代表产品一致性通过，不能用脚本批量填写视觉核验结论。
 
@@ -113,7 +113,7 @@ Windows 启动器也可寻找已安装的可用环境；脚本本身不会自动
 上传商品实拍与必要细节，复制并补充：
 
 ```text
-$create-amazon-listing-images
+$sanshiliu-amazon-image-skill
 
 请根据以下资料成套制作亚马逊美国站七图与 6 组 A+ 双端图，共 19 张。
 两套共用视觉规范；图库第 3、7 张采用不同的写实人物使用场景，避开人脸。

@@ -1,8 +1,8 @@
 <div align="center">
 
-[![Amazon Listing Images](assets/github-cover.svg)](https://sanshiliu.com/)
+[![Sanshiliu Amazon Image Generator](assets/github-cover.svg)](https://sanshiliu.com/)
 
-# Amazon Listing Images
+# Sanshiliu Amazon Image Generator（三十六亚马逊图片生成器）
 
 **A shared visual system for product galleries and desktop/mobile A+ images.**
 
@@ -72,12 +72,12 @@ Send this in a Codex session supporting local skills:
 ```text
 Use $skill-installer to install the skill from the repository root:
 https://github.com/sanshiliu-studio/create-amazon-listing-images
-Install it with the name create-amazon-listing-images.
+Install it with the name sanshiliu-amazon-image-skill.
 ```
 
 Invoke it in a subsequent turn. If it does not appear, reopen Codex. You can also download the repository and attach its `SKILL.md` to a conversation. See the [official skill installation guidance](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use).
 
-For project discovery, expose the skill at `<project>/.agents/skills/create-amazon-listing-images/SKILL.md`. Existing `.codex/skills` installations can use a directory link to the original folder, keeping one source rather than independent copies. Add a project `AGENTS.md` instruction to read that file for product-image tasks. If discovery has not refreshed, explicitly provide the full skill path; report the path actually read at task startup. Filesystem accessibility alone does not prove the current session has refreshed its skill list.
+For project discovery, expose the skill at `<project>/.agents/skills/sanshiliu-amazon-image-skill/SKILL.md`. Existing `.codex/skills` installations can use a directory link to the original folder, keeping one source rather than independent copies. Add a project `AGENTS.md` instruction to read that file for product-image tasks. If discovery has not refreshed, explicitly provide the full skill path; report the path actually read at task startup. Filesystem accessibility alone does not prove the current session has refreshed its skill list.
 
 Actual-product reproduction is the default; concept exploration requires an explicit user request or acceptance. Supply actual SKU references and product invariants with every product-image call. Bind each visual review to the final file's SHA-256 and recheck it before delivery. File-validator success does not establish product fidelity, and scripts must not populate visual-review passes automatically.
 
@@ -94,7 +94,7 @@ The scripts do not install dependencies automatically or call a paid image-gener
 Provide product photographs and confirmed specifications, then send:
 
 ```text
-$create-amazon-listing-images
+$sanshiliu-amazon-image-skill
 
 Create a coordinated Amazon US gallery and 6 paired A+ groups: 19 images total.
 Use a shared visual specification. Gallery images 03 and 07 must show distinct
