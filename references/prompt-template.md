@@ -19,6 +19,7 @@ Claims and sources: [preserve every user-supplied claim, value and qualifier ass
 Reference images: [each supplied image and its role, if available]
 Actual tool reference inputs: [actual SKU photo identifiers supplied through the current tool's supported reference mechanism; edit target when editing; label style/composition references separately]
 Shared visual style: [same-SKU gallery version and shared style record; or clearly marked provisional direction]
+Style scope and source: [current SKU/set version; distinguish user-specified direction from the current task's design choices; no unrelated work-folder or previous-product defaults]
 Primary request: [the clear purchasing question this image answers]
 Buyer value and limits: [specific source-backed benefit or selection information, including material usage/fit limitations; MAIN identifies the actual sold product without added copy]
 Visible evidence: [actual structure, detail, action, measurement or supported data that makes this point understandable; locate it in the composition]
@@ -66,25 +67,26 @@ Belt MAIN composition: Arrange the actual belt in a natural, horizontally elonga
 
 商品照片有多角度时指定每张的参考用途。不要以“参考风格”为由把竞品产品形状带入用户商品。首图生成的猜测细节不能自动升级成商品事实。
 
-全套保持同一光色方向、背景色系及排版体系，各张可用不同角度和景别承担不同用途。主图仍以白底和该类目要求为准；不能把场景图的配景搬进主图。
+同一套保持协调的商品呈现、字体层级与视觉识别；各张按卖点选择背景、光线、景别和版式，不要求复用同一张杂志页面模板。主图仍以白底和该类目要求为准；不能把场景图的配景搬进主图。另一 SKU 的历史提示词和排版代码不自动成为本次默认值。
 
 一致性范围包括七图与 A+ 的桌面、移动版本。收尾时对照共同视觉规范和实际七图检查，而不是只比较新生成的 A+ 图片。
 
 ## 将视觉方向写具体
 
-例如已确认的奶油白哑光陶瓷花瓶副图，可描述为：
+按本图的信息任务填写以下字段，不预填特定审美。已有通用结构时直接完善对应字段，无需重复整段：
 
 ```text
-Art direction: Warm, understated home styling with the vase as the clear focal point.
-Scene/backdrop: A light wood side table against a warm white wall; restrained supporting decor.
-Materials/textures: Preserve the reference vase's matte ceramic finish and subtle surface variation.
-Lighting: Soft directional side light revealing surface and silhouette; retain highlight and shadow detail.
-Color palette: True cream-white product color, coordinated wood and warm-white surroundings.
-Composition/framing: Clearly show the vase at a believable table-scale; keep its silhouette unobstructed.
-Text (verbatim): No added text.
+Art direction: [current product and buyer information needs; user's chosen direction when supplied; explain the concrete visual choice]
+Scene/backdrop: [setting or graphic field supporting this image's information; MAIN stays pure white]
+Materials/textures: [preserve this SKU's actual material, color and finish]
+Lighting: [make the relevant structure and action readable without changing product appearance]
+Color palette: [current brand/product palette and contrast needed for readable copy]
+Composition/framing: [arrange the actual product, visible evidence and full assigned user content for this image; vary layouts by information task]
+Typography: [type and hierarchy chosen for current brand and readability; no inherited default font pair]
+Text (verbatim): [all assigned user content and authorized copy; MAIN has no added text]
 ```
 
-只适用于用户资料支持的材质、颜色和外形。对鲜艳的运动或儿童商品另选合适方向，不沿用这套暖白配色。
+不自动附加 editorial、magazine、暖白木桌、纸纹底、细分隔线、Georgia 衬线标题或大留白；用户指定或本次信息任务确实适用时才选用，并记录适用范围。不得把“反杂志风”变成另一套统一模板。
 
 ## 常见错误
 

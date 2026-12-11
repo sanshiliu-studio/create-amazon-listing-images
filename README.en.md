@@ -50,6 +50,8 @@ This is a **revision preview**. Gallery image 01 and A05 desktop still need surf
 
 ## Key rules
 
+- **Style scope:** coordinate gallery and A+ within the current SKU/set, without forcing identical layouts or an editorial aesthetic. Choose typography, backgrounds and visual direction for the current product and information needs; respect explicitly requested brand continuity. Task records, scripts and examples are not global defaults and may become persistent rules only when the user explicitly requests that scope.
+
 - **Preserve user content:** retain user-supplied copy, specifications and selling points and map them to the intended images. Missing independent evidence permits a reminder, not unilateral deletion, weakening or rewriting. Distinguish user inputs from AI inventions and independent verification. Preserve originals, flag specific conflicts, and obtain consent for substantive changes. See [user-content preservation](references/user-content-preservation.md).
 
 - **Selling-point coverage:** map confirmed facts to buyer value, visible evidence and image assignments before choosing layouts. Secondary gallery and A+ images may use necessary headlines, explanations, detail views and labels; lifestyle images must demonstrate actual use value. Review the final images for missing claims, unreadable evidence and repetition. Minimalism is optional, and improved conversion is not guaranteed. See [selling-point planning](references/selling-point-planning.md).
