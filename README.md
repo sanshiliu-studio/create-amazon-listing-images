@@ -14,7 +14,7 @@
 [![Validation](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml/badge.svg)](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml)
 [![Website](https://img.shields.io/badge/作者-三十六-6366f1?style=flat-square)](https://sanshiliu.com/)
 
-[快速开始](#快速开始) · [完整使用说明](使用说明.md) · [技能规则](SKILL.md) · [English](README.en.md) · [三十六的网站](https://sanshiliu.com/)
+[快速开始](#快速开始) · [完整使用说明](使用说明.md) · [更新日志](CHANGELOG.md) · [技能规则](SKILL.md) · [English](README.en.md) · [三十六的网站](https://sanshiliu.com/)
 
 </div>
 

@@ -1,0 +1,15 @@
+# 更新日志
+
+## 2026-12-11 · 技能改名
+
+中文显示名改为 **三十六亚马逊图片生成器**。调用名从 `$create-amazon-listing-images` 改为 `$sanshiliu-amazon-image-skill`。技能配置、默认提示词、中英文 README、使用说明和封面均已更新。[查看改名提交](https://github.com/sanshiliu-studio/create-amazon-listing-images/commit/84f78b997fd76f128f4c453e49263185bc401c88)
+
+### 已安装旧版的用户
+
+1. 按 [README 的安装说明](README.md#安装) 从原仓库更新技能，使用安装目录名 `sanshiliu-amazon-image-skill`。
+2. 如果项目的 `AGENTS.md` 或目录链接指向旧安装目录，将它更新为实际的新路径。把常用提示词中的旧调用名替换为 `$sanshiliu-amazon-image-skill`。
+3. 在项目中新开一个 Codex 对话，输入下面的指令，并附上本款产品实拍图和卖点。
+
+```text
+$sanshiliu-amazon-image-skill 根据我上传的实拍图和卖点，制作 7 张商品图库图和 6 组 A+ 桌面端、移动端图片。
+```

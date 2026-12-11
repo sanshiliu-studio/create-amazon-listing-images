@@ -11,7 +11,7 @@
 [![19 Assets](https://img.shields.io/badge/Default-19%20Images-0d9488?style=flat-square)](#default-deliverables)
 [![Validation](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml/badge.svg)](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml)
 
-[中文](README.md) · [Skill instructions](SKILL.md) · [Full user guide, Chinese](使用说明.md) · [Author website](https://sanshiliu.com/)
+[中文](README.md) · [Skill instructions](SKILL.md) · [Changelog (Chinese)](CHANGELOG.md) · [Full user guide, Chinese](使用说明.md) · [Author website](https://sanshiliu.com/)
 
 </div>
 
