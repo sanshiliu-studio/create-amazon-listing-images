@@ -24,6 +24,10 @@ Primary request: [the clear purchasing question this image answers]
 Buyer value and limits: [specific source-backed benefit or selection information, including material usage/fit limitations; MAIN identifies the actual sold product without added copy]
 Visible evidence: [actual structure, detail, action, measurement or supported data that makes this point understandable; locate it in the composition]
 Information hierarchy: [main product/proof, exact headline, necessary explanation and detail labels; remove repetition, not essential facts; MAIN has no overlays]
+Selling-point IDs: [all assigned S IDs from the user's content; do not invent additional benefits to fill a layout]
+Visible headline (verbatim): [exact product-specific benefit/fact headline to render inside this image; MAIN: none]
+Visible selling-point list (verbatim): [each assigned point as a separate readable line/block, preserving all user values and qualifiers; do not leave this only in captions or metadata; MAIN: none]
+Point-to-visual mapping: [for each S ID, specify its text location and the actual product detail/action/fit view that explains it; no fabricated test evidence]
 Art direction: [category-appropriate visual character; intended audience/positioning if known]
 Scene/backdrop: [pure white for MAIN; appropriate setting for secondary]
 Composition/framing: [immediately recognizable focal point; complete product or a justified detail view]
@@ -40,6 +44,8 @@ No gift box, ribbon, gift bag, included gifts, or implied gift packaging.
 No unauthorized third-party trademarks, copyrighted characters, or celebrity likeness.
 No watermark, promotional badges, prices, ratings, fabricated claims, or invented accessories.
 ```
+
+以上文案字段必须互相一致。承担卖点任务的副图或 A+ 不使用通用 `No added text`；该值仅用于白底主图或用户明确要求的纯视觉图片。多条卖点逐条写出准确文字与位置，不用“add selling points”代替；生成后按卖点编号从实际最终图片核对文字、位置与可读性，无法显示完整时修订，不把计划当成成图。
 
 `Output target` 是优先请求，不是工具能力或实际像素的证明。图库默认接受原生规格，包括1086×1448，读取首张实际尺寸并核对画幅、商品和清晰度后直接继续整套；不再询问是否接受预览，不因未超过2000px而重试，也不把1086×1448写死成工具永久上限。图库验收明确用 `--gallery-resolution native`，只有本次另行指定严格高分辨率时用 `high`。A+ 首组双端仍须按1464×600和600×450分别通过文件、内容及可读性检查，再批量制作；指定单端修订只预检该端。A+或另行指定的硬指标失败按 SKILL.md 上限纠正。将实测尺寸、采用的验收模式和范围记在 `prompts.md`，不把原生输出报告为已达到高分辨率目标。
 
