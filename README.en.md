@@ -50,6 +50,8 @@ This is a **revision preview**. Gallery image 01 and A05 desktop still need surf
 
 ## Key rules
 
+- **Preserve user content:** retain user-supplied copy, specifications and selling points and map them to the intended images. Missing independent evidence permits a reminder, not unilateral deletion, weakening or rewriting. Distinguish user inputs from AI inventions and independent verification. Preserve originals, flag specific conflicts, and obtain consent for substantive changes. See [user-content preservation](references/user-content-preservation.md).
+
 - **Selling-point coverage:** map confirmed facts to buyer value, visible evidence and image assignments before choosing layouts. Secondary gallery and A+ images may use necessary headlines, explanations, detail views and labels; lifestyle images must demonstrate actual use value. Review the final images for missing claims, unreadable evidence and repetition. Minimalism is optional, and improved conversion is not guaranteed. See [selling-point planning](references/selling-point-planning.md).
 
 - **Product fidelity across all categories:** inspect every generated or edited product image against actual SKU photos and confirmed facts, regardless of image type, batch size, or revision scope. Check close-up texture, structure, accessories, dimensions, and implied features; verify each SKU separately in multi-product scenes. Review desktop and mobile separately and recheck revised exports. Correct discrepancies before acceptance; unchecked, unverified, or failed images do not count as completed deliverables. Do not substitute generic concept products when actual-product fidelity is required.
