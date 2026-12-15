@@ -1,153 +1,191 @@
 <div align="center">
 
-[![Sanshiliu Amazon Image Generator](assets/github-cover.svg)](https://sanshiliu.com/)
+<img src="assets/github-cover.svg" alt="Sanshiliu Amazon Image Generator" width="100%">
 
-# Sanshiliu Amazon Image Generator（三十六亚马逊图片生成器）
+# Sanshiliu Amazon Image Generator
 
-**A shared visual system for product galleries and desktop/mobile A+ images.**
+A Codex skill for Amazon US sellers. Turn product photos and selling points into **19 images** across a 7-image gallery and 6 desktop/mobile A+ pairs, then review each image against the product.
+
+`$sanshiliu-amazon-image-skill`
 
 [![Codex Skill](https://img.shields.io/badge/Codex-Skill-111827?style=flat-square)](SKILL.md)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue?style=flat-square)](LICENSE)
 [![19 Assets](https://img.shields.io/badge/Default-19%20Images-0d9488?style=flat-square)](#default-deliverables)
 [![Validation](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml/badge.svg)](https://github.com/sanshiliu-studio/create-amazon-listing-images/actions/workflows/validate.yml)
 
-[中文](README.md) · [Skill instructions](SKILL.md) · [Changelog (Chinese)](CHANGELOG.md) · [Full user guide, Chinese](使用说明.md) · [Author website](https://sanshiliu.com/)
+[Install](#installation) · [Quick start](#quick-start) · [Gallery](#example-gallery) · [FAQ](#faq) · [Changelog](CHANGELOG.md) · [中文](README.md)
 
 </div>
 
-## Overview
+## Installation
 
-A Codex skill for planning, generating, revising, and reviewing Amazon US product images. It coordinates the workflow with the image tools available in the current session. The included Python scripts perform read-only file validation; they do not generate images.
+Paste this request into Codex with local skill support. To generate or edit images, use a session with an image tool available.
 
-**Author: 三十六 · [sanshiliu.com](https://sanshiliu.com/)**
+```text
+Use $skill-installer to install the complete skill from the root of this GitHub repository.
+https://github.com/sanshiliu-studio/create-amazon-listing-images
+Use --path . --name sanshiliu-amazon-image-skill
+```
 
-## Default deliverables
+Open a new chat and type `$sanshiliu-amazon-image-skill`. If the skill is missing from the list, restart Codex.
 
-| Asset | Count | Specification |
-|---|---:|---|
-| Product gallery | 7 | 1 main image + 6 secondary images; preferred targets: non-fashion 2560×2560, fashion 2304×3072; native outputs including 1086×1448 are also accepted by default |
-| A+ desktop | 6 | 1464×600 each |
-| A+ mobile | 6 | 600×450 each, with a dedicated layout |
-| Total | **19** | Shared product facts, colors, lighting, materials, typography, and scene direction |
+<details>
+<summary>Manual installation for a single project</summary>
 
-New production requests include both sets unless the user explicitly limits the scope. Partial revisions preserve unrelated images. Native gallery resolution is already accepted: continue without repeatedly asking for preview approval or automatically upscaling. Missing evidence, failed A+ requirements, or separately requested hard requirements remain visible as incomplete items.
+[Download the repository ZIP](https://github.com/sanshiliu-studio/create-amazon-listing-images/archive/refs/heads/main.zip) and extract it. Rename the complete folder containing `SKILL.md` to `sanshiliu-amazon-image-skill` and place it under `.agents/skills/` in your project. Keep the supporting files, including `agents/`, `references/`, and `scripts/`.
+
+Check that `.agents/skills/sanshiliu-amazon-image-skill/SKILL.md` is accessible from the project. For an existing installation, see [Updating the skill](#updating-the-skill). If the project uses a directory link, update its target.
+
+</details>
+
+## Quick start
+
+Upload photos of the exact product and provide dimensions, materials, quantity, included accessories, and selling points. Then send this request.
+
+```text
+$sanshiliu-amazon-image-skill Use my product photos and specifications to create a complete Amazon US gallery and A+ set. Respond in English.
+```
+
+The default conversation language is Chinese, with English copy in the images. The example above requests an English response. For a smaller task, copy any one of these lines.
+
+```text
+$sanshiliu-amazon-image-skill Plan the selling points, layouts, and English copy for 6 A+ pairs. Stop at the plan.
+$sanshiliu-amazon-image-skill Create only the 7 gallery images.
+$sanshiliu-amazon-image-skill Create only 6 A+ pairs, matching the 7 gallery images I uploaded.
+$sanshiliu-amazon-image-skill Change only the background of A03 mobile. Preserve the product and copy. Save a new version.
+```
+
+[Full input template and revision examples in Chinese](使用说明.md)
 
 ## Example gallery
 
 ### adidas VL Court 3.0 · Women’s Sneakers
 
-Browse 7 gallery images covering product details, sizing and styling. Compare 6 A+ modules side by side on desktop and mobile.
+Select any image to inspect the details at full size.
 
-<p>
-  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G01.jpg" width="30%" alt="A white VL Court 3.0 sneaker with black stripes and a brown sole, angled to the left."></a>
-  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G03.jpg" width="30%" alt="A woman in cropped jeans steps forward in the white low-top sneakers."></a>
-  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G07.jpg" width="30%" alt="A seated woman wears white sneakers with a burgundy pleated dress."></a>
-</p>
+| Main image | Key benefits | Denim styling |
+|---|---|---|
+| [![White low-top sneaker on white](examples/vl-court/VLCourt-amazon-7/G01.jpg)](examples/vl-court/VLCourt-amazon-7/G01.jpg) | [![Front view and cushioning callout](examples/vl-court/VLCourt-amazon-7/G02.jpg)](examples/vl-court/VLCourt-amazon-7/G02.jpg) | [![Sneakers worn with cropped jeans](examples/vl-court/VLCourt-amazon-7/G03.jpg)](examples/vl-court/VLCourt-amazon-7/G03.jpg) |
+| **Toe detail** | **Size guide** | **Dress styling** |
+| [![T-toe overlay and stitching](examples/vl-court/VLCourt-amazon-7/G04.jpg)](examples/vl-court/VLCourt-amazon-7/G04.jpg) | [![US sizes and foot lengths](examples/vl-court/VLCourt-amazon-7/G05.jpg)](examples/vl-court/VLCourt-amazon-7/G05.jpg) | [![Sneakers worn with a burgundy dress](examples/vl-court/VLCourt-amazon-7/G07.jpg)](examples/vl-court/VLCourt-amazon-7/G07.jpg) |
 
-[View all 19 images](examples/vl-court/) · [Download 19 JPEGs](https://github.com/sanshiliu-studio/create-amazon-listing-images/raw/refs/heads/main/examples/vl-court/VLCourt-19.zip) · [Open the HTML demo offline](examples/vl-court/#offline)
+### A+ layouts for desktop and mobile
 
-## Key rules
+| Desktop · 1464×600 | Mobile · 600×450 |
+|---|---|
+| [![Sneaker profile on a blue court on desktop](examples/vl-court/VLCourt-aplus/desktop/A01D.jpg)](examples/vl-court/VLCourt-aplus/desktop/A01D.jpg) | [![Sneaker profile on a blue court on mobile](examples/vl-court/VLCourt-aplus/mobile/A01M.jpg)](examples/vl-court/VLCourt-aplus/mobile/A01M.jpg) |
+| [![Foot length and size example on desktop](examples/vl-court/VLCourt-aplus/desktop/A05D.jpg)](examples/vl-court/VLCourt-aplus/desktop/A05D.jpg) | [![Foot length and size example on mobile](examples/vl-court/VLCourt-aplus/mobile/A05M.jpg)](examples/vl-court/VLCourt-aplus/mobile/A05M.jpg) |
 
-- **Style scope:** coordinate gallery and A+ within the current SKU/set, without forcing identical layouts or an editorial aesthetic. Choose typography, backgrounds and visual direction for the current product and information needs; respect explicitly requested brand continuity. Task records, scripts and examples are not global defaults and may become persistent rules only when the user explicitly requests that scope.
+[View all 19 images](examples/vl-court/) · [Download 19 JPEGs](https://github.com/sanshiliu-studio/create-amazon-listing-images/raw/refs/heads/main/examples/vl-court/VLCourt-19.zip) · [Offline demo instructions](examples/vl-court/#offline)
 
-- **Preserve user content:** retain user-supplied copy, specifications and selling points and map them to the intended images. Missing independent evidence permits a reminder, not unilateral deletion, weakening or rewriting. Distinguish user inputs from AI inventions and independent verification. Preserve originals, flag specific conflicts, and obtain consent for substantive changes. See [user-content preservation](references/user-content-preservation.md).
+## Default deliverables
 
-- **Selling-point coverage:** map confirmed facts to buyer value, visible evidence and image assignments before choosing layouts. Secondary gallery and A+ images may use necessary headlines, explanations, detail views and labels; lifestyle images must demonstrate actual use value. Review the final images for missing claims, unreadable evidence and repetition. Minimalism is optional, and improved conversion is not guaranteed. See [selling-point planning](references/selling-point-planning.md).
+| Assets | Count | Layout and dimensions |
+|---|---:|---|
+| Product gallery | 7 | 1 main image on white and 6 secondary images. Fashion uses portrait images, preferably 2304×3072. Other categories use square images, preferably 2560×2560. |
+| Desktop A+ | 6 | 1464×600 each |
+| Mobile A+ | 6 | 600×450 each, composed for mobile |
+| **Total** | **19** | Separate files sharing the same visual direction |
 
-- **Product fidelity across all categories:** inspect every generated or edited product image against actual SKU photos and confirmed facts, regardless of image type, batch size, or revision scope. Check close-up texture, structure, accessories, dimensions, and implied features; verify each SKU separately in multi-product scenes. Review desktop and mobile separately and recheck revised exports. Correct discrepancies before acceptance; unchecked, unverified, or failed images do not count as completed deliverables. Do not substitute generic concept products when actual-product fidelity is required.
-- **Consistent art direction:** gallery and A+ records reference the same visual specification. A+ uses independently designed compositions.
-- **Human lifestyle scenes:** a complete gallery includes at least 2 distinct photorealistic human-use scenes, normally images 03 and 07. Faces remain outside the frame. AI-generated people are not described as actual product photography.
-- **Numeric clarity:** use Arabic digits throughout image copy, captions, alt text, and new prompts, including values below 10. Examples: `1.50 in / 3.8 cm`, `2 pieces`, `Step 1`.
-- **AI-person disclosure:** applicable files carry the exact `contains-synthetic-performer` keyword in Windows Tags and XMP metadata, with readback verification.
-- **Separate reviews:** product fidelity, visual/content review, and file validation are recorded independently.
+Native gallery sizes are accepted when the aspect matches the category. For example, the sneaker gallery can use 1086×1448. The skill skips automatic upscaling. If the shortest side must exceed 2000 px, specify that in your request. A+ uses the fixed dimensions above.
 
-The gallery covers the main product, core benefit, human scene 1, details, dimensions, usage, and human scene 2. A+ covers positioning, value, materials/construction, usage/styling, fit/dimensions, and remaining purchase questions.
+## From product photos to delivery
 
-## Installation
+1. **Check the product.** Match color, texture, construction, quantity, and accessories to the exact item. If an angle is missing, the skill identifies what it needs and continues with the supported views.
+2. **Plan the selling points.** Map each claim to a buyer question, visible evidence, and a specific image. Preserve supplied copy and specifications, flag unverified details, and seek consent before substantive changes. [Planning](references/selling-point-planning.md) · [Preserving supplied content](references/user-content-preservation.md)
+3. **Design the set.** Choose scenes, colors, typography, and lighting for the product. A full gallery includes at least 2 distinct photorealistic scenes showing the product in use, normally images 03 and 07. Keep faces outside the frame. Use Arabic digits for measurements, quantities, and steps.
+4. **Review each export.** Compare every final image against the product photos. Record product fidelity, visual and copy review, and technical validation separately. Correct discrepancies and recheck the result. Report unchecked or failed images separately. [Product review](references/product-consistency.md)
 
-Send this in a Codex session supporting local skills:
+<details>
+<summary>What goes into the 7 gallery images and 6 A+ pairs?</summary>
+
+| Image | Purpose |
+|---|---|
+| 01 | Show the actual product and quantity on white. |
+| 02 | Highlight the main reasons to buy, with specific supporting details. |
+| 03 | Show a person wearing or using the product. |
+| 04 | Show material or construction details visible in the references. |
+| 05 | Identify the measured part and show dimensions in inches and centimeters. |
+| 06 | Demonstrate use, styling, installation, or storage. |
+| 07 | Show the product in a different real-world use scenario with a person. |
+
+The 6 A+ pairs typically cover positioning, value, construction, use, fit, and remaining buyer questions. Adapt the sequence to the product and create fresh compositions for A+. Review content and readability on both layouts. [A+ layouts](references/aplus-images.md) · [A+ content rules](references/aplus-content-rules.md)
+
+</details>
+
+## FAQ
+
+**Does “make 7 gallery images” include A+?**  
+Yes. New requests default to both sets. Say “gallery only” or “A+ only” to limit the scope. Asking for a plan alone produces a plan.
+
+**Can I start without photos?**  
+You can plan the content first. Accurate reproduction requires photos of the actual item and its key details. Explicitly requested concept images are labeled separately.
+
+**Will every product look like the example?**  
+The skill chooses a visual direction for each product. Supply brand guidelines or images from an existing series when you want continuity.
+
+**How are AI-generated people labeled?**  
+Images containing generated or redrawn photorealistic people or body parts, including hands, carry the verified metadata keyword `contains-synthetic-performer`. On Windows, check Properties → Details → Tags. The included Windows writer supports JPEG. [Metadata guide](references/synthetic-performer.md)
+
+**Does validation guarantee Amazon approval?**  
+Amazon reviews submissions against marketplace, category, and content rules. Check the current requirements before publishing. [Review guide](references/amazon-rules.md)
+
+## Updating the skill
+
+Read the [changelog](CHANGELOG.md) and locate your active installation. If you used `$create-amazon-listing-images`, change saved prompts to `$sanshiliu-amazon-image-skill` and update old paths in your project's `AGENTS.md`.
+
+- **Codex installation** — use the request below.
+- **Git clone** — save local changes, confirm you are on the skill repository's `main` branch, and run `git pull --ff-only`.
+- **Manual installation** — back up local edits outside the skills directory and replace the installation with the complete new folder. Keep a single active copy. Restart Codex after updating.
 
 ```text
-Use $skill-installer to install the skill from the repository root:
-https://github.com/sanshiliu-studio/create-amazon-listing-images
-Install it with the name sanshiliu-amazon-image-skill.
+Update the installed sanshiliu-amazon-image-skill from https://github.com/sanshiliu-studio/create-amazon-listing-images.
+Check the installation path and local edits. Preserve my customizations.
+Verify the skill entry point and supporting files.
 ```
 
-Invoke it in a subsequent turn. If it does not appear, reopen Codex. You can also download the repository and attach its `SKILL.md` to a conversation. See the [official skill installation guidance](https://learn.chatgpt.com/docs/build-skills#install-curated-skills-for-local-use).
+## Development and validation
 
-For project discovery, expose the skill at `<project>/.agents/skills/sanshiliu-amazon-image-skill/SKILL.md`. Existing `.codex/skills` installations can use a directory link to the original folder, keeping one source rather than independent copies. Add a project `AGENTS.md` instruction to read that file for product-image tasks. If discovery has not refreshed, explicitly provide the full skill path; report the path actually read at task startup. Filesystem accessibility alone does not prove the current session has refreshed its skill list.
+<details>
+<summary>Run file checks, verify AI-person tags, and run regression tests</summary>
 
-Actual-product reproduction is the default; concept exploration requires an explicit user request or acceptance. Supply actual SKU references and product invariants with every product-image call. Bind each visual review to the final file's SHA-256 and recheck it before delivery. File-validator success does not establish product fidelity, and scripts must not populate visual-review passes automatically.
-
-The file validators use Python 3.11+ and Pillow/ImageCms. Install the pinned dependency when needed:
+Run these commands at the repository root with Python 3.11+ and Pillow with ImageCms. On Windows, the [PowerShell launcher](scripts/verify_images.ps1) can locate an available runtime.
 
 ```sh
 python -m pip install -r requirements.txt
 ```
 
-The scripts do not install dependencies automatically or call a paid image-generation API.
-
-## Quick start
-
-Provide product photographs and confirmed specifications, then send:
-
-```text
-$sanshiliu-amazon-image-skill
-
-Create a coordinated Amazon US gallery and 6 paired A+ groups: 19 images total.
-Use a shared visual specification. Gallery images 03 and 07 must show distinct
-photorealistic human-use scenes with faces excluded.
-A+ desktop: 1464×600. A+ mobile: 600×450, with a dedicated composition.
-Use Arabic digits for every numeric value. Review the final product appearance,
-structure, dimensions, and claims against the supplied references.
-Do not invent missing specifications.
-
-Product and SKU:
-Color, material, and finish:
-Confirmed dimensions and measurement definitions:
-Sold quantity and included items:
-Confirmed features and supporting evidence:
-Reference images and their roles:
-Brand/style references, if available:
-```
-
-For a limited task, explicitly request gallery-only, A+-only, content planning without generation, or a named image revision.
-
-## Validation
-
-Read the first gallery image's actual dimensions and review its category aspect, product, and clarity, then continue at the accepted native resolution without another approval. A shortest side above 2000px remains a preferred goal rather than a default stop condition. The first desktop/mobile A+ pair must still meet its fixed sizes. Failed A+ or separately requested hard requirements allow at most 1 materially different, supported correction.
-
-Run these examples from the repository directory with actual image paths:
-
 ```sh
-python -B -X utf8 scripts/verify_images.py --category other --gallery-resolution native --expected-count 1 gallery-01.jpg
-python -B -X utf8 scripts/verify_images.py --category other --aplus-layout desktop --expected-count 1 A01-desktop.jpg
-python -B -X utf8 scripts/verify_images.py --category other --aplus-layout mobile --expected-count 1 A01-mobile.jpg
+# Fashion gallery main image
+python -B -X utf8 scripts/verify_images.py --category fashion --gallery-resolution native --expected-count 1 examples/vl-court/VLCourt-amazon-7/G01.jpg
+
+# Desktop A+
+python -B -X utf8 scripts/verify_images.py --category fashion --aplus-layout desktop --expected-count 1 examples/vl-court/VLCourt-aplus/desktop/A01D.jpg
+
+# Mobile A+
+python -B -X utf8 scripts/verify_images.py --category fashion --aplus-layout mobile --expected-count 1 examples/vl-court/VLCourt-aplus/mobile/A01M.jpg
+
+# Lifestyle image with AI-person metadata check
+python -B -X utf8 scripts/verify_images.py --category fashion --gallery-resolution native --expected-count 1 --synthetic-performer examples/vl-court/VLCourt-amazon-7/G03.jpg examples/vl-court/VLCourt-amazon-7/G03.jpg
 ```
 
-Use separate batches for a complete set: gallery count 7, desktop count 6, mobile count 6. The skill uses `--gallery-resolution native` by default; choose `high` only for an explicitly requested shortest side above 2000px. Omitting the flag retains the legacy high-resolution check for compatibility. A+ dimensions are unaffected. Add `--synthetic-performer <path>` for every applicable AI-person file in the current batch.
+For the complete example, run separate batches of 7 gallery images, 6 desktop images, and 6 mobile images. Set `--expected-count` for each batch. Repeat `--synthetic-performer` for each applicable image and include it in the positional input list.
 
-Checks include dimensions, actual format and matching suffix, sampled ICC behavior or valid PNG sRGB declarations, transparency, animation, byte/exact-pixel duplicates, and required disclosure metadata. A+ also requires a file below 2,000,000 bytes and declared DPI of at least 72 in both directions.
+Use `--category fashion` for portrait fashion images and `--category other` for square images. The skill passes `--gallery-resolution native` explicitly. Omitting the flag in a direct script call retains the legacy `high` check requiring the shortest side to exceed 2000 px. A+ has separate checks for exact dimensions, files under 2,000,000 bytes, and at least 72 DPI on both axes.
 
-These checks do not recognize product redesigns, true performance, human-scene quality, or text errors. The operator reviews final images against source evidence and records those results separately. The Windows metadata writer supports actual JPEG files; other platforms/formats require separate verification.
-
-## Repository
-
-- [`SKILL.md`](SKILL.md): workflow entry point.
-- [`使用说明.md`](使用说明.md): complete Chinese user guide.
-- [`references/`](references/): content, fidelity, metadata, and validation procedures.
-- [`scripts/`](scripts/): file validators and the Windows metadata writer.
-- [`tests/`](tests/): regression tests.
+The validator checks format, color profile, transparency, and duplicates. Visually review appearance, claims, and text against the references and record the SHA-256 of each reviewed export. [Validation guide](references/file-validation.md)
 
 ```sh
 python -B -X utf8 -m unittest discover -s tests -v
 ```
 
-Only explicitly selected public generated examples are included under `examples/`. Personal product photographs, customer records, and other generation outputs and working records remain local. The local `outputs/` directory is ignored.
+[Skill entry point](SKILL.md) · [Display name and prompt](agents/openai.yaml) · [References](references/) · [Scripts](scripts/) · [Tests](tests/)
 
-These export sizes and creative rules are project defaults, not a claim that every Amazon module has the same requirements. Current category rules and platform review remain separate. This independent project is not endorsed by Amazon or OpenAI.
+</details>
 
----
+The [examples directory](examples/) contains selected public cases. Keep personal photos, customer records, and product working files outside the skill repository.
+
+This project is independently maintained and unaffiliated with Amazon or OpenAI.
 
 ## License
 
