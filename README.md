@@ -39,19 +39,17 @@
 
 ## 示例预览
 
-### 酒红金扣女士腰带
+### adidas VL Court 3.0 女鞋
 
-**7 张图库＋6 组 A+ 双端，共19张**，展示从白底主图、真人穿搭到 A+ 两端的成套视觉。
+7 张图库展示白底主图、鞋头细节、尺码和穿搭。6 组 A+ 可对照查看桌面端与移动端的构图和排版。
 
 <p>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/01.jpg" width="30%" alt="酒红腰带白底主图示例，皮面细纹待校准"></a>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/03.jpg" width="30%" alt="酒红腰带牛仔裤穿搭场景示例"></a>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/07.jpg" width="30%" alt="酒红腰带连衣裙穿搭场景示例"></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G01.jpg" width="30%" alt="VL Court 3.0 女鞋 · 白底主图"></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G03.jpg" width="30%" alt="VL Court 3.0 女鞋 · 牛仔穿搭"></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G07.jpg" width="30%" alt="VL Court 3.0 女鞋 · 裙装穿搭"></a>
 </p>
 
-[查看全部19张与下载方法](examples/burgundy-belt/) · [交互预览文件](examples/burgundy-belt/index.html) · [更多示例](examples/)
-
-此案例为**修订预览**，图库01和A05桌面版仍有皮面细纹待校准；保留原检查记录，不代表已通过最终实物保真验收或平台审核。交互HTML需下载仓库后打开，GitHub文件页显示源码。
+[查看全部 19 张图](examples/vl-court/) · [下载 19 张 JPEG](https://github.com/sanshiliu-studio/create-amazon-listing-images/raw/refs/heads/main/examples/vl-court/VLCourt-19.zip) · [离线打开演示](examples/vl-court/#offline)
 
 ## 为什么做成一套
 

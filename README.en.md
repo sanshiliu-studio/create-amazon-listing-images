@@ -34,19 +34,17 @@ New production requests include both sets unless the user explicitly limits the 
 
 ## Example gallery
 
-### Burgundy belt with a gold-tone buckle
+### adidas VL Court 3.0 · Women’s Sneakers
 
-**7 gallery images + 6 desktop/mobile A+ pairs: 19 images in total.**
+Browse 7 gallery images covering product details, sizing and styling. Compare 6 A+ modules side by side on desktop and mobile.
 
 <p>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/01.jpg" width="30%" alt="Burgundy belt main-image draft; surface texture still needs calibration"></a>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/03.jpg" width="30%" alt="Burgundy belt styled with jeans"></a>
-  <a href="examples/burgundy-belt/"><img src="examples/burgundy-belt/images/07.jpg" width="30%" alt="Burgundy belt styled with a dress"></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G01.jpg" width="30%" alt="A white VL Court 3.0 sneaker with black stripes and a brown sole, angled to the left."></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G03.jpg" width="30%" alt="A woman in cropped jeans steps forward in the white low-top sneakers."></a>
+  <a href="examples/vl-court/"><img src="examples/vl-court/VLCourt-amazon-7/G07.jpg" width="30%" alt="A seated woman wears white sneakers with a burgundy pleated dress."></a>
 </p>
 
-[View all 19 images and download instructions](examples/burgundy-belt/) · [Interactive HTML file](examples/burgundy-belt/index.html)
-
-This is a **revision preview**. Gallery image 01 and A05 desktop still need surface-texture calibration; final product fidelity and platform approval are not established. The original review notes are retained. Download the repository to open the interactive HTML; GitHub's file view displays source code.
+[View all 19 images](examples/vl-court/) · [Download 19 JPEGs](https://github.com/sanshiliu-studio/create-amazon-listing-images/raw/refs/heads/main/examples/vl-court/VLCourt-19.zip) · [Open the HTML demo offline](examples/vl-court/#offline)
 
 ## Key rules
 
